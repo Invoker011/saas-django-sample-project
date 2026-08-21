@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title_name %} Homepage - {{block.super}} {% endblock title_name %}
+
+{% block description %}
+    <h3> 
+        My name is {{user_name}}. And I am {{user_profession}}.
+    </h3>
+    <p>
+        Total Count: {{total_count}}
+    </p>
+    <p>
+        Page Count: {{ page_count }}
+    </p>
+    <p>
+        Time Stamp: {{time_stamp}}
+    </p>
+    {% include 'snippets/is_authorised_check.html' %}
+{% endblock description %}
